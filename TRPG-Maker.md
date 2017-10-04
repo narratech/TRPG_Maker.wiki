@@ -1,0 +1,8 @@
+Welcome to the TRPGMaker wiki!
+
+Here you will learn what is the connection of this project with [IsoUnity](https://github.com/Victorma/IsoUnity) (and maybe other related projects such as [Puppeteer](https://github.com/Victorma/Puppeteer)).
+
+Projects with similar names:
+* TRPG Maker, board games design tool
+https://boardgamegeek.com/thread/1373459/game-design-tool-trpg-maker
+https://itunes.apple.com/es/app/trpg-maker/id981990835?mt=12
