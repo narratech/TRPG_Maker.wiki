@@ -4,5 +4,5 @@ Here you will learn what is the connection of this project with [IsoUnity](https
 
 Projects with similar names:
 * TRPG Maker, board games design tool 
-([BoardGameGeek](https://boardgamegeek.com/thread/1373459/game-design-tool-trpg-maker)
+([BoardGameGeek](https://boardgamegeek.com/thread/1373459/game-design-tool-trpg-maker) and
 [iTunes](https://itunes.apple.com/es/app/trpg-maker/id981990835?mt=12))
