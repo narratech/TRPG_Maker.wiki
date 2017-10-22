@@ -11,6 +11,6 @@ The basic features of IsoUnity are:
     * Create dialogues with options in a own interface
     * Create an inventory in a own interface
     * Teleport players to any cell 
-    * Create item interactions
+    * Create items
 * Create events for the entities
 * Create sequences in a easy own interface, using conditions and forks
