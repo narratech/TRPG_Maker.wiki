@@ -2,15 +2,15 @@
 With [IsoUnity](https://github.com/Victorma/IsoUnity) you can create games just with mouse clicks, creating cells in isometric view and (someday!) without write any code line.
 The basic features of IsoUnity are:
 
-* Create a video-game without write any code line
-* Create a map with an own map editor in a few clicks, with several cells at same time
-* An own program in the tool to adapted textures
-* Create entities:
-    * Input for players 
-    * Move players or NPC's to any cell (using A* algorithm)
-    * Create dialogues with options in a own interface
-    * Create an inventory in a own interface
+* Visual editor for programming video game logic without lines of code:
+    * Move players or NPCs to any cell (using A* algorithm)
+    * Create events for affecting the entities
+    * Create sequences in a easy own interface, using conditions and forks
+    * Create dialogues with options with an own interface
     * Teleport players to any cell 
-    * Create items
-* Create events for the entities
-* Create sequences in a easy own interface, using conditions and forks
+    * Input for players 
+* Map editor for creating scenarios in a few clicks, managing several cells at same time
+* Texture manager for adapting textures to isometric/normal views
+* Decorator/Entities editor:
+    * Pickable items (that will be managed by an inventory in the future)
+
