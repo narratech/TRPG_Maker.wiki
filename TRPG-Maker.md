@@ -2,6 +2,8 @@ Welcome to the TRPGMaker wiki!
 
 TRPGMaker is an extension of [IsoUnity](https://github.com/Narratech/TRPGMaker/wiki/IsoUnity) to create tactical video-games.
 
+The idea of creating a game with TRPGMaker is that many narrative/generic features can be done using IsoUnity (dialogues and also exploration of tile-based scenarios), but specific features for tactic combat, estrategic character & inventory management, trading, crafting..
+
 Here you will learn what is the connection of this project with [IsoUnity](https://github.com/Victorma/IsoUnity) (and maybe other related projects such as [Puppeteer](https://github.com/Victorma/Puppeteer)).
 
 Projects with similar names:
