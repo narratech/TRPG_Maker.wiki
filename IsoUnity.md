@@ -12,5 +12,6 @@ The basic features of IsoUnity are:
 * Map editor for creating scenarios in a few clicks, managing several cells at same time
 * Texture manager for adapting textures to isometric/normal views
 * Decorator/Entities editor:
-    * Pickable items (that will be managed by an inventory in the future)
+    * Pickable items 
+    * An inventory for the player to manage these items 
 
