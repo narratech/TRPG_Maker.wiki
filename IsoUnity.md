@@ -1,5 +1,5 @@
 [IsoUnity](https://github.com/Victorma/IsoUnity) is a set of tools for Unity to create video-games in isometric 3D style. This tools has been created by Iván Pérez Colado and Víctor Manuel Pérez as degree's final project (2014).
-With [IsoUnity](https://github.com/Victorma/IsoUnity) you can create games just with mouse clicks, creating cells in isometric view and without write any code line.
+With [IsoUnity](https://github.com/Victorma/IsoUnity) you can create games just with mouse clicks, creating cells in isometric view and (someday!) without write any code line.
 The basic features of IsoUnity are:
 
 * Create a video-game without write any code line
