@@ -6,7 +6,7 @@ The idea of creating a game with TRPGMaker is that many narrative/generic featur
 
 Here you will learn what is the connection of this project with [IsoUnity](https://github.com/Victorma/IsoUnity) (and maybe other related projects such as [Puppeteer](https://github.com/Victorma/Puppeteer)).
 
-1. IsoUnity create maps with many cells, TRPGMaker uses a _selector_ to analyzing the cells around the layer character to paint the map with different color, thereby the player could know where he can move. The class where TRPGMaker and IsoUnity join is called _Painter_.
+1. IsoUnity creates maps with many cells, TRPGMaker uses a _selector_ to analyzing the cells around the layer character to paint the map with different color, thereby the player could know where he can move. The class where TRPGMaker and IsoUnity join is called _Painter_.
 
 1. Game is used in IsoUnity to join a map with IsoUnity's tools, with TRPGMaker must include turn into Game to analyzing all the playable characters in the map.
 
